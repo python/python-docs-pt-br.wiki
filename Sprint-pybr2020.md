@@ -3,6 +3,7 @@ Seja bem-vindo à página da [sprint] de tradução da Python Brasil 2020! Obrig
 # Quando
 
 Dia: 07 de novembro (Sábado)
+
 Horário: 10-13h e 14-17h
 
 # Recomendações
