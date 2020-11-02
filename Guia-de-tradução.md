@@ -9,7 +9,7 @@ Este é um guia de tradução da documentação do Python.
 
 1. Acesse https://www.transifex.com/
 2. Clique em "Try for free" no canto superior da página 
-3. Preencha os seus dados no formulário de cadastro, selecione "Aderir a um projeto existente" e, em seguia, selecione seu idioma "Portuguese (Brazil) (pt_BR)".
+3. Preencha os seus dados no formulário de cadastro, selecione "Aderir a um projeto existente" e, em seguida, selecione seu idioma "Portuguese (Brazil) (pt_BR)".
 
 # Entrar na equipe brasileira de tradução
 
