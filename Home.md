@@ -14,5 +14,5 @@ Outros links:
 [Guia de teste]: https://github.com/python/python-docs-pt-br/wiki/Guia-de-teste
 [Sprint de Tradução da Python Brasil 2020]: https://github.com/python/python-docs-pt-br/wiki/Sprint-pybr2020
 
-[@ptbr_i18n]: https://t.me/pybr_i18n
+[@pybr_i18n]: https://t.me/pybr_i18n
 [pt_BR do python-doc no Transifex]: https://www.transifex.com/python-doc/python-newest/language/pt_BR/
