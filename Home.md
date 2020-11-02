@@ -10,9 +10,9 @@ Outros links:
  - Grupo de telegram: [@ptbr_i18n]
  - Traduzir: [pt_BR do python-doc no Transifex]
 
-[Guia de tradução]: /guia-de-traducao
-[Guia de teste]: /guia-de-teste
-[Sprint de Tradução da Python Brasil 2020]: /sprint-pybr-2020
+[Guia de tradução]: https://github.com/python/python-docs-pt-br/wiki/Guia-de-tradução
+[Guia de teste]: https://github.com/python/python-docs-pt-br/wiki/Guia-de-teste
+[Sprint de Tradução da Python Brasil 2020]: https://github.com/python/python-docs-pt-br/wiki/Sprint-pybr2020
 
 [@ptbr_i18n]: https://t.me/pybr_i18n
 [pt_BR do python-doc no Transifex]: https://www.transifex.com/python-doc/python-newest/language/pt_BR/
