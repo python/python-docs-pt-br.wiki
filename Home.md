@@ -7,7 +7,7 @@ Outros guias:
  - [Guia de teste]
 
 Outros links:
- - Grupo de telegram: [@ptbr_i18n]
+ - Grupo de telegram: [@pybr_i18n]
  - Traduzir: [pt_BR do python-doc no Transifex]
 
 [Guia de tradução]: https://github.com/python/python-docs-pt-br/wiki/Guia-de-tradução
