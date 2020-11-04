@@ -31,7 +31,7 @@ Este é um guia de tradução da documentação do Python. A tradução é coord
 # Políticas
 
 - **Traduza apenas no projeto [python-newest] que é sempre a versão mais recente do Python.** Sua tradução é automaticamente replicada em versões anteriores, de forma que não se justifica gastar esforços traduzindo diretamente versões anteriores.
-- **Respeite a tradução de termos conforme o [glossário do Transifex] e o [glossário do Python]** para manter a consistência por toda a documentação. Caso precise divergir, faça-o com cautela. Considere discutir a questão com outros tradutores.
+- **Respeite a tradução de termos conforme o [glossário do Transifex] e o [glossário do Python]** para manter a consistência por toda a documentação. Caso precise divergir, faça-o com cautela. Considere discutir a questão com outros(as) tradutores(as).
 
 # Recomendações
 
