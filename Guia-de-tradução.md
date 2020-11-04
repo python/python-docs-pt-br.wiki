@@ -18,7 +18,7 @@ Este é um guia de tradução da documentação do Python. A tradução é coord
 1. Acesse https://www.transifex.com/python-doc/python-newest/
 2. Clique em "Entrar na equipe"
 3. Leia o Contrato de Licença do Colaborador (CLA) e clique em Entrar
-4. Aguarde ser aceito.
+4. Apresente-se no grupo de Telegram [@pybr_i18n] da equipe enquanto aguarda ser aceito na equipe no Transifex.
 
 # Como traduzir
 
@@ -54,9 +54,9 @@ Este é um guia de tradução da documentação do Python. A tradução é coord
 [Veja também]: #veja-também
 
 [python-newest]: https://www.transifex.com/python-doc/python-newest/language/pt_BR/
-
 [glossário do Transifex]: https://www.transifex.com/python-doc/python-newest/glossary/pt_BR/
 [glossário do Python]: https://docs.python.org/pt-br/3/glossary.html
+[@pybr_i18n]: https://t.me/pybr_i18n
 
 [Getting Started as a Translator]: https://docs.transifex.com/getting-started-1/translators
 [Translating with the Web Editor]: https://docs.transifex.com/translation/translating-with-the-web-editor
