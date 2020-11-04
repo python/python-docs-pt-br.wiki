@@ -24,9 +24,10 @@ Este é um guia de tradução da documentação do Python. A tradução é coord
 
 1. Acesse https://www.transifex.com/python-doc/python-newest/language/pt_BR/
 2. Escolha o recurso desejado para entrar no editor web do Transifex
-3. No editor web, vá traduzindo uma mensagem por vez
+3. Escolha o recurso que deseja traduzir
+4. Vá traduzindo uma mensagem por vez
 
-> **Dica:** No Transifex, "projetos" têm "recurso" e cada "recurso" representa uma página da documentação do Python. Por exemplo, `library--os` é o [library/os.html](https://docs.python.org/pt-br/3.9/library/os.html). Escolha o recurso que você deseja traduzir.
+> **Dica:** No Transifex, "projetos" têm "recurso" e cada "recurso" representa uma página da documentação do Python. Por exemplo, `library--os` é o [library/os.html](https://docs.python.org/pt-br/3.9/library/os.html).
 
 # Políticas
 
