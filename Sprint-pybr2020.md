@@ -6,11 +6,6 @@ Dia: 07 de novembro (Sábado)
 
 Horário: 10-13h e 14-17h
 
-# Recomendações
-
-- **Novato, comece com uma tradução pequena.** No início, uma página gigante pode ser cansativa e desmotivadora. Então, seria melhor começar traduzindo uma página menor para terminar mais rápido e mesmo assim com qualidade.
-- **Informe no chat o que você escolheu traduzir.** Isso ajuda coordenarmos os esforços e a sabermos quem está atuando em quê. Assim evitamos conflito esforços e podemos dar conselhos.
-
 # Links
 
 Discord da Python Brasil 2020:
@@ -20,6 +15,11 @@ Discord da Python Brasil 2020:
 Guias na wiki:
  - [Guia de tradução]
  - [Guia de teste]
+
+# Recomendações
+
+- **Novato, comece com uma tradução pequena.** No início, uma página gigante pode ser cansativa e desmotivadora. Então, seria melhor começar traduzindo uma página menor para terminar mais rápido e mesmo assim com qualidade.
+- **Informe no chat o que você escolheu traduzir.** Isso ajuda coordenarmos os esforços e a sabermos quem está atuando em quê. Assim evitamos conflito esforços e podemos dar conselhos.
 
 
 [Guia de tradução]: https://github.com/python/python-docs-pt-br/wiki/Guia-de-tradução
