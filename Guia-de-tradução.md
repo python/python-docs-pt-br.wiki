@@ -18,16 +18,15 @@ Este é um guia de tradução da documentação do Python. A tradução é coord
 1. Acesse https://www.transifex.com/python-doc/python-newest/
 2. Clique em "Entrar na equipe"
 3. Leia o Contrato de Licença do Colaborador (CLA) e clique em Entrar
-4. Apresente-se no grupo de Telegram [@pybr_i18n] da equipe enquanto aguarda ser aceito na equipe no Transifex.
+4. Apresente-se no grupo de Telegram [@pybr_i18n] da equipe enquanto aguarda ser aceito(a) na equipe no Transifex.
 
 # Como traduzir
 
 1. Acesse https://www.transifex.com/python-doc/python-newest/language/pt_BR/
-2. Escolha o recurso desejado para entrar no editor web do Transifex
-3. Escolha o recurso que deseja traduzir
-4. Vá traduzindo uma mensagem por vez
+2. Escolha o recurso que deseja traduzir
+3. Vá traduzindo uma mensagem por vez
 
-> **Dica:** No Transifex, "projetos" têm "recurso" e cada "recurso" representa uma página da documentação do Python. Por exemplo, `library--os` é o [library/os.html](https://docs.python.org/pt-br/3.9/library/os.html).
+> **Dica:** No Transifex, "projetos" têm "recurso" e cada "recurso" representa uma página da documentação do Python. Por exemplo, `library--os` é o recurso referente a [library/os.html](https://docs.python.org/pt-br/3.9/library/os.html).
 
 # Políticas
 
@@ -36,9 +35,9 @@ Este é um guia de tradução da documentação do Python. A tradução é coord
 
 # Recomendações
 
-- **Informe aos demais tradutores qual módulo você vai começar a traduzir.** Desta forma, podemos evitar conflitos de esforços de tradução
-- **Solicite revisão quando concluir.** Revisão pode melhorar a qualidade da tradução, então deixe os outros saberem que você terminou e peça um segundo olhar sobre ela.
-- **Converse com outros tradutores para decidirmos qual a melhor tradução.** Às vezes, um termo pode ter várias traduções possíveis. Na dúvida, inicie uma conversa com os demais tradutores para encontrar a melhor tradução
+- **Informe em nosso grupo de Telegram [@pybr_i18n], para ciência de tradutores(as), qual módulo você vai começar a traduzir.** Desta forma, podemos evitar conflitos de esforços de tradução
+- **Solicite revisão quando concluir.** Revisão pode melhorar a qualidade da tradução, então deixe os(as) outros(as) saberem que você terminou e peça um segundo olhar sobre ela.
+- **Converse com outros(as) tradutores(as) para decidirmos qual a melhor tradução.** Às vezes, um termo pode ter várias traduções possíveis. Na dúvida, inicie uma conversa com demais tradutores(as) para encontrar a melhor tradução
 
 # Veja também
 
