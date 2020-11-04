@@ -12,9 +12,9 @@ Discord da Python Brasil 2020:
  - Canal texto [#traducao-documentacao-do-python]
  - Mesa de voz/vídeo ~#traducao~ (será criada no dia do evento)
 
-Guias na wiki:
- - [Guia de tradução]
- - [Guia de teste]
+# Guias
+
+Antes de começar, que tal ler nosso [Guia de tradução] e o [Guia de teste]?
 
 # Recomendações
 
