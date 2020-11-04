@@ -6,11 +6,11 @@ Dia: 07 de novembro (Sábado)
 
 Horário: 10-13h e 14-17h
 
-# Links
+# Onde
 
-Discord da Python Brasil 2020:
- - Canal texto [#traducao-documentacao-do-python]
- - Mesa de voz/vídeo ~#traducao~ (será criada no dia do evento)
+[Discord da Python Brasil 2020] nos seguintes locais:
+ - Canal texto: [#traducao-documentacao-do-python]
+ - Mesa de voz/vídeo: ~#traducao~ (será criada no dia do evento)
 
 # Guias
 
@@ -25,6 +25,7 @@ Antes de começar, que tal ler nosso [Guia de tradução] e o [Guia de teste]?
 [Guia de tradução]: https://github.com/python/python-docs-pt-br/wiki/Guia-de-tradução
 [Guia de teste]: https://github.com/python/python-docs-pt-br/wiki/Guia-de-teste
 
+[Discord da Python Brasil 2020]: https://discord.gg/yZe9Dtku
 [sprint]: https://pt.wikipedia.org/wiki/Sprint_(desenvolvimento_de_software)
 [#traducao-documentacao-do-python]: https://discord.gg/pUwjFq8d
 [Guia de tradução]: (traduzir)
