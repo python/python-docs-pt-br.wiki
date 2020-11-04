@@ -15,7 +15,7 @@ Horário: 10-13h e 14-17h
 
 Discord da Python Brasil 2020:
  - Canal texto [#traducao-documentacao-do-python]
- - Canal de voz/vídeo [#traducao-documentacao-do-python]
+ - Mesa de voz/vídeo ~#traducao~ (será criada no dia do evento)
 
 Guias na wiki:
  - [Guia de tradução]
