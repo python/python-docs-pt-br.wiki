@@ -88,7 +88,7 @@ Por exemplo, para baixar a tradução de library--os, o comando seria:
 venv\bin\tx -fr python-newest.library--os
 ```
 
-Baixado com sucesso, agora você pode [Compilar a documentação traduzida].
+Baixado com sucesso, agora você pode [Compilar a documentação traduzida]. Em seguida, pode [Servir em um servidor web local].
 
 ## Servir em um servidor web local
 
@@ -112,3 +112,4 @@ Sua documentação deve estar disponível em http://localhost:8000.
 [repositório do cpython]: https://github.com/python/cpython
 
 [Compilar a documentação traduzida]: #compilar-a-documentação-traduzida
+[Servir em um servidor web local]: #servir-em-um-servidor-web-local
