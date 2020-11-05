@@ -64,9 +64,37 @@ Este comando **não** baixa traduções do transifex, apenas usa as traduções 
 
 Avisos são, por padrão, tratados como erro. Então, havendo um erro de sintaxe ReStructuredText que é considerado aviso, será mostrado como erro.
 
+## Baixar uma tradução do Transifex
+
+Isto é muito útil quando se deseja testar uma tradução específica que ainda não foi publicada, mas que está no Transifex.
+
+Antes de baixar a tradução, certifique-se de ter os pacotes do PyPI instalados no ambiente virtual, executando:
+
+```
+make venv 
+```
+
+Então, o comando é o seguinte:
+
+```
+venv\bin\tx -fr <projeto>.<recurso>
+```
+
+sendo `<projeto>` sempre **python-newest**, que é projeto ("versão") que deve receber tradução, e `<recurso>` o nome do recurso que você traduziu no Transifex, como **library--os**, **reference--datamodel**, **whatsnew--3_9** etc.
+
+Por exemplo, para baixar a tradução de library--os, o comando seria:
+
+```
+venv\bin\tx -fr python-newest.library--os
+```
+
+Baixado com sucesso, agora você pode [Compilar a documentação traduzida].
+
 ## Verificar ortografia
 
 
 [.transifexrc em Configuration Files]: https://docs.transifex.com/client/client-configuration#~/-transifexrc
 
 [repositório do cpython]: https://github.com/python/cpython
+
+[Compilar a documentação traduzida]: #compilar-a-documentação-traduzida
