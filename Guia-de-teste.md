@@ -1,7 +1,5 @@
 Este é um guia de teste da tradução da documentação do Python.
 
-> Ainda estamos trabalhando neste guia. Em breve, esta página estará repleta de informações.
-
 Testar a tradução, em que pese não ser obrigatório, ajuda a garantir tradução conforme contexto, a garantir a correta conjugação verbal em cada caso, a evitar erros de sintaxe ReStructuredText e outros erros.
 
 # Preparando o ambiente
