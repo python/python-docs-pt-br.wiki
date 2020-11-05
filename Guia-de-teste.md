@@ -52,6 +52,16 @@ Tenha em mente que a execução o script de compilação baixará e utilizará u
 
 ## Compilar a documentação traduzida
 
+Dentro do diretório python-docs-pt-br, execute:
+
+```
+make build
+```
+
+Este comando vai instalar pacotes do PyPI, clonar o repositório cpython e demais ajustes necessários, para então compilar a documentação.
+
+Avisos são, por padrão, tratados como erro. Então, havendo um erro de sintaxe ReStructuredText que é considerado aviso, será mostrado como erro.
+
 ## Verificar ortografia
 
 
