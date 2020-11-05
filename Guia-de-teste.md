@@ -60,6 +60,8 @@ make build
 
 Este comando vai instalar pacotes do PyPI, clonar o repositório cpython e demais ajustes necessários, para então compilar a documentação.
 
+Este comando **não** baixa traduções do transifex, apenas usa as traduções disponíveis no python-docs-pt-br local. Caso queira baixar do Transifex, use `make pull`, o que pode demorar 30 minutos.
+
 Avisos são, por padrão, tratados como erro. Então, havendo um erro de sintaxe ReStructuredText que é considerado aviso, será mostrado como erro.
 
 ## Verificar ortografia
