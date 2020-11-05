@@ -1,4 +1,4 @@
-Seja bem-vindo à wiki da equipe brasileira de tradução da documentação do Python!
+Seja bem-vindo(a) à wiki da equipe brasileira de tradução da documentação do Python!
 
 [Participe da nossa sprint de tradução na pybr 2020!]🚀
 
