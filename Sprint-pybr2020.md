@@ -1,4 +1,4 @@
-Seja bem-vindo à página da [sprint] de tradução da Python Brasil 2020! Obrigado pelo interesse participar!
+Seja bem-vindo(a) à página da [sprint] de tradução da Python Brasil 2020! Obrigado pelo interesse participar!
 
 # Quando
 
@@ -18,7 +18,7 @@ Antes de começar, que tal ler nosso [Guia de tradução] e o [Guia de teste]?
 
 # Recomendações
 
-- **Novato, comece com uma tradução pequena.** No início, uma página gigante pode ser cansativa e desmotivadora. Então, seria melhor começar traduzindo uma página menor para terminar mais rápido e mesmo assim com qualidade.
+- **Novato(a), comece com uma tradução pequena.** No início, uma página gigante pode ser cansativa e desmotivadora. Então, seria melhor começar traduzindo uma página menor para terminar mais rápido e mesmo assim com qualidade.
 - **Informe no chat o que você escolheu traduzir.** Isso ajuda coordenarmos os esforços e a sabermos quem está atuando em quê. Assim evitamos conflito esforços e podemos dar conselhos.
 - **Entre também em nosso grupo de Telegram** para manter contato após o término da Python Brasil 2020.
 
