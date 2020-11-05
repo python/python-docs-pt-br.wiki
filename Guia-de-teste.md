@@ -80,7 +80,7 @@ Então, o comando é o seguinte:
 venv\bin\tx -fr <projeto>.<recurso>
 ```
 
-sendo `<projeto>` sempre **python-newest**, que é projeto ("versão") que deve receber tradução, e `<recurso>` o nome do recurso que você traduziu no Transifex, como **library--os**, **reference--datamodel**, **whatsnew--3_9** etc.
+sendo `<projeto>` sempre **python-newest**, que é o projeto ("versão") que deve receber tradução, e `<recurso>` o nome do recurso que você traduziu no Transifex, como **library--os**, **reference--datamodel**, **whatsnew--3_9** etc.
 
 Por exemplo, para baixar a tradução de library--os, o comando seria:
 
