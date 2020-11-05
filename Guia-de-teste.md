@@ -2,6 +2,19 @@ Este é um guia de teste da tradução da documentação do Python.
 
 Testar a tradução, em que pese não ser obrigatório, ajuda a garantir tradução conforme contexto, a garantir a correta conjugação verbal em cada caso, a evitar erros de sintaxe ReStructuredText e outros erros.
 
+- [Preparando o ambiente]
+  - [Sistema operacional]
+  - [Instalar programas necessários]
+  - [Configurar transifex-client]
+  - [Clonar o repositório]
+- [Testando tradução]
+  - [Compilar a documentação traduzida]
+  - [Baixar uma tradução do Transifex]
+  - [Servir em um servidor web local]
+  - [Verificar ortografia]
+    - [make spell]
+    - [pospell]
+
 # Preparando o ambiente
 
 ## Sistema operacional
@@ -138,10 +151,21 @@ venv\bin\pospell -l pt_BR -p dict library/os.po
 
 O resultado será emitida para a saída padrão (stdout).
 
+[Preparando o ambiente]: #preparando-o-ambiente
+[Sistema operacional]: #sistema-operacional
+[Instalar programas necessários]: #instalar-programas-necessários
+[Configurar transifex-client]:
+#configurar-transifex-client
+[Clonar o repositório]: #clonar-o-repositório
+[Testando tradução]: #testando-tradução
+[Compilar a documentação traduzida]: #compilar-a-documentação-traduzida
+[Baixar uma tradução do Transifex]: #baixar-uma-tradução-do-transifex
+[Servir em um servidor web local]: #servir-em-um-servidor-web-local
+[Verificar ortografia]: #verificar-ortografia
+[make spell]: #make-spell
+[pospell]: #pospell
+
+
 [.transifexrc em Configuration Files]: https://docs.transifex.com/client/client-configuration#~/-transifexrc
 
 [repositório do cpython]: https://github.com/python/cpython
-
-[Compilar a documentação traduzida]: #compilar-a-documentação-traduzida
-[Servir em um servidor web local]: #servir-em-um-servidor-web-local
-[make spell]: #make-spell
