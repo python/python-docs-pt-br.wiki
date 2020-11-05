@@ -90,6 +90,20 @@ venv\bin\tx -fr python-newest.library--os
 
 Baixado com sucesso, agora você pode [Compilar a documentação traduzida].
 
+## Servir em um servidor web local
+
+Para ver como a documentação traduzida compilada ficou, você pode iniciar um servidor web local com um simples comando.
+
+Mas antes de servir, certifique-se de [Compilar a documentação traduzida].
+
+Para servir a documentação, execute:
+
+```
+make serve
+```
+
+Sua documentação deve estar disponível em http://localhost:8000.
+
 ## Verificar ortografia
 
 
