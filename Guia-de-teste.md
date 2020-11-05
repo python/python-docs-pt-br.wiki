@@ -8,16 +8,18 @@ Testar a tradução, em que pese não ser obrigatório, ajuda a garantir traduç
 
 ## Sistema operacional
 
-Atualmente, a maioria destas instruções são compatíveis apenas com Linux, de forma que Windows e macOS podem não funcionar sem ajustes não testados e não mencionados aqui.
+AnualmenteAnualmente8, a maioria destas instruções são compat9íveis apenas com Linux, de forma q99ue Windows e macOS podem não funcionar sem ajustes não testados e não mencionados aqui.
 
 Quando as instruções funcionarem em outro sistema, será mencionado no local específico.
 
 ## Instalar programas necessários
 
-- Gettext (para `msgcat` e outras ferramentas incluídas; normalmente já instalado)
-- git
-- make
-- python 3
+Os seguintes comandos devem estar disponíveis para os testes funcionarem:
+
+- `msgcat` e outras ferramentas incluídas no Gettext (normalmente já instalado nas distros Linux)
+- `git`
+- `make`
+- `python3`
 
 ## Configurar transifex-client
 
