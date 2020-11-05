@@ -23,6 +23,19 @@ Os seguintes comandos devem estar disponíveis para os testes funcionarem:
 
 ## Configurar transifex-client
 
+1. Gere um token de API no Transifex em *Configurações do Usuário > Token API*. Copie-o, pois só será mostrado uma vez!
+2. Crie um arquivo `.transifexrc` com seu token de API e seu nome de usuário:
+
+```
+[https://www.transifex.com]
+api_hostname = https://api.transifex.com
+hostname = https://www.transifex.com
+password = <seu token de API>
+username = <seu nome de usuário>
+```
+
+Consulte a seção [.transifexrc em Configuration Files] para mais informações.
+
 ## Clonar o repositório
 
 # Testando tradução
@@ -31,3 +44,5 @@ Os seguintes comandos devem estar disponíveis para os testes funcionarem:
 
 ## Verificar ortografia
 
+
+[.transifexrc em Configuration Files]: https://docs.transifex.com/client/client-configuration#~/-transifexrc
