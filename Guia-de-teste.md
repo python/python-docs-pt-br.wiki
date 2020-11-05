@@ -40,6 +40,14 @@ Consulte a seção [.transifexrc em Configuration Files] para mais informações
 
 ## Clonar o repositório
 
+Escolha um diretório onde gostaria de manter a cópia local do repositório e execute:
+
+```
+git clone https://github.com/python/python-docs-pt-br
+```
+
+Tenha em mente que a execução o script de compilação baixará e utilizará uma cópia do [repositório do cpython] ao lado do repositório local (isto é, `../cpython` de dentro do `python-docs-pt-br`)
+
 # Testando tradução
 
 ## Compilar a documentação traduzida
@@ -48,3 +56,5 @@ Consulte a seção [.transifexrc em Configuration Files] para mais informações
 
 
 [.transifexrc em Configuration Files]: https://docs.transifex.com/client/client-configuration#~/-transifexrc
+
+[repositório do cpython]: https://github.com/python/cpython
