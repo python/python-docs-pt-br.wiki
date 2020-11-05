@@ -106,6 +106,39 @@ Sua documentação deve estar disponível em http://localhost:8000.
 
 ## Verificar ortografia
 
+Erros de escrita acontecem, então é sempre interessante fazer uma varredura na documentação para encontrá-los e corrigi-los.
+
+Veja a seguir algumas formas de fazer esta verificação.
+
+### make spell
+
+Para verificar ortografia de toda a documentação traduzida, basta executar:
+
+```
+make spell
+```
+
+Uma vez terminada a operação, um diretório `.pospell` listará os erros de escrita da seguinte forma:
+- `.pospell/typos.txt`: um arquivo texto com todos os erros de escrita encontrados, mostrando apenas uma vez cada ocorrência de erro.
+- `.pospell/out/<nome-arquivo>.txt`: um arquivo txt para cada arquivo .po disponível no diretório python-docs-pt-br, listando os erros de escrita do respectivo arquivo .po.
+
+### pospell
+
+Para verificar a ortografia de apenas um arquivo, em vez de verificar toda documentação com [make spell], pode-se usar a ferramenta pospell:
+
+```
+venv\bin\pospell -l pt_BR -p dict <nome-do-arquivo>.po
+```
+
+sendo `dict` o nome do arquivo de dicionário localizado no repositório python-docs-pt-br, e `<nome-do-arquivo>.po` o arquivo .po que você deseja testar.
+
+Por exemplo, seu quiser verificar a ortografia da biblioteca **os**, cuja tradução encontra-se em `library/os.po`, o comando seria:
+
+```
+venv\bin\pospell -l pt_BR -p dict library/os.po
+```
+
+O resultado será emitida para a saída padrão (stdout).
 
 [.transifexrc em Configuration Files]: https://docs.transifex.com/client/client-configuration#~/-transifexrc
 
@@ -113,3 +146,4 @@ Sua documentação deve estar disponível em http://localhost:8000.
 
 [Compilar a documentação traduzida]: #compilar-a-documentação-traduzida
 [Servir em um servidor web local]: #servir-em-um-servidor-web-local
+[make spell]: #make-spell
