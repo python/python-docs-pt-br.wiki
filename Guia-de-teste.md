@@ -23,6 +23,8 @@ Os seguintes comandos devem estar disponíveis para os testes funcionarem:
 
 ## Configurar transifex-client
 
+Esta seção fornece os passos para configuração do `tx`, a ferramenta de linha de comando do Transifex.
+
 1. Gere um token de API no Transifex em *Configurações do Usuário > Token API*. Copie-o, pois só será mostrado uma vez!
 2. Crie um arquivo `.transifexrc` com seu token de API e seu nome de usuário:
 
