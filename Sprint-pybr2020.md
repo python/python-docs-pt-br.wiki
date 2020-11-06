@@ -1,4 +1,4 @@
-Seja bem-vindo(a) à página da [sprint] de tradução da Python Brasil 2020! Obrigado pelo interesse participar!
+Seja bem-vindo(a) à página da [sprint] da [Python Brasil 2020] para a tradução da [documentação do Python]! Obrigado pelo interesse participar!
 
 # Quando
 
@@ -26,6 +26,8 @@ Antes de começar, que tal ler nosso [Guia de tradução] e o [Guia de teste]?
 [Guia de tradução]: https://github.com/python/python-docs-pt-br/wiki/Guia-de-tradução
 [Guia de teste]: https://github.com/python/python-docs-pt-br/wiki/Guia-de-teste
 
+[Python Brasil 2020]: 2020.pythonbrasil.org.br/
+[documentação do Python]: docs.python.org/pt-br/
 [Discord da Python Brasil 2020]: https://discord.gg/yZe9Dtku
 [sprint]: https://pt.wikipedia.org/wiki/Sprint_(desenvolvimento_de_software)
 [#traducao-documentacao-do-python]: https://discord.gg/pUwjFq8d
