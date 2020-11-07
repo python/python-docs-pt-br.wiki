@@ -1,4 +1,4 @@
-Este é um guia de tradução da documentação do Python. A tradução é coordenada no Transifex, sendo necessário criar/ter uma conta. Para traduzir, acesse https://www.transifex.com/python-doc/python-newest/language/pt_BR/. Veja mais instruções abaixo.
+Este é um guia de tradução da documentação do Python. A tradução é coordenada no Transifex, sendo necessário criar/ter uma conta. Veja mais instruções abaixo.
 
 - [Criar conta no Transifex]
 - [Entrar na equipe brasileira de tradução]
