@@ -10,7 +10,7 @@ Horário: 10-13h e 14-17h
 
 [Discord da Python Brasil 2020] nos seguintes locais:
  - Canal texto: [#traducao-documentacao-do-python]
- - Mesa de voz/vídeo: ~#traducao~ (será criada no dia do evento)
+ - Mesa de voz/vídeo: [#traducao]
 
 # Guias
 
@@ -31,4 +31,5 @@ Antes de começar, que tal ler nosso [Guia de tradução] e o [Guia de teste]?
 [Discord da Python Brasil 2020]: https://discord.gg/yZe9Dtku
 [sprint]: https://pt.wikipedia.org/wiki/Sprint_(desenvolvimento_de_software)
 [#traducao-documentacao-do-python]: https://discord.gg/pUwjFq8d
+[#traducao]: https://discord.gg/J6vhpC33
 [Guia de tradução]: (traduzir)
