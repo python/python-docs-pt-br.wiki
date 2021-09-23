@@ -36,6 +36,7 @@ Este é um guia de tradução da documentação do Python. A tradução é coord
 # Recomendações
 
 - **Informe em nosso grupo de Telegram [@pybr_i18n], para ciência de tradutores(as), qual módulo você vai começar a traduzir.** Desta forma, podemos evitar conflitos de esforços de tradução
+- **Considere traduzir com a página da documentação aberta** para melhor compreender o contexto das strings que estão sendo traduzidas.
 - **Solicite revisão quando concluir.** Revisão pode melhorar a qualidade da tradução, então deixe os(as) outros(as) saberem que você terminou e peça um segundo olhar sobre ela.
 - **Converse com outros(as) tradutores(as) para decidirmos qual a melhor tradução.** Às vezes, um termo pode ter várias traduções possíveis. Na dúvida, inicie uma conversa com demais tradutores(as) para encontrar a melhor tradução
 
