@@ -1,11 +1,21 @@
-Este é um guia de tradução da documentação do Python. A tradução é coordenada no Transifex, sendo necessário criar/ter uma conta. Veja mais instruções abaixo.
-
+Sumário:
+- [Sobre]
 - [Criar conta no Transifex]
 - [Entrar na equipe brasileira de tradução]
 - [Como traduzir]
 - [Políticas]
 - [Recomendações]
 - [Veja também]
+
+# Sobre
+
+A tradução da documentação do Python para outros idiomas ocorria de forma não oficial (inclusive português brasileiro, veja https://wiki.python.org.br/PythonDoc e http://turing.com.br/pydoc/2.7/), até que a [PEP 545] apresentou uma organização que permitisse publicar versões traduzidas da documentação sob o endereço oficial da Documentação do Python, https://docs.python.org.
+
+A partir da PEP 545, cada equipe de idioma tem um repositório de arquivos de tradução. Toda noite, os arquivos de tradução deste repositório são obtidas para gerar uma documentação traduzida para ser publicada no docs.python.org.
+
+A tradução é coordenada sob a [organização python-doc no Transifex], enquanto a conversa entre/com os membros da equipe ocorre no grupo de Telegram [@pybr_i18n].
+
+Veja as instruções para começar a contribuir.
 
 # Criar conta no Transifex
 
@@ -46,7 +56,7 @@ Este é um guia de tradução da documentação do Python. A tradução é coord
 - [Translating with the Web Editor] na documentação do Transifex
 - [Quick reStructuredText] -- dicas rápidas sobre RST
 
-
+[Sobre]: #sobre
 [Criar conta no Transifex]: #criar-conta-no-transifex
 [Entrar na equipe brasileira de tradução]: #entrar-na-equipe-brasileira-de-tradução
 [Como traduzir]: #como-traduzir
@@ -54,10 +64,13 @@ Este é um guia de tradução da documentação do Python. A tradução é coord
 [Recomendações]: #recomendações
 [Veja também]: #veja-também
 
+[PEP 545]: https://www.python.org/dev/peps/pep-0545/
+[@pybr_i18n]: https://t.me/pybr_i18n
+[organização python-doc no Transifex]: https://www.transifex.com/python-doc/
 [python-newest]: https://www.transifex.com/python-doc/python-newest/language/pt_BR/
 [glossário do Transifex]: https://www.transifex.com/python-doc/python-newest/glossary/pt_BR/
 [glossário do Python]: https://docs.python.org/pt-br/3/glossary.html
-[@pybr_i18n]: https://t.me/pybr_i18n
+
 
 [Getting Started as a Translator]: https://docs.transifex.com/getting-started-1/translators
 [Translating with the Web Editor]: https://docs.transifex.com/translation/translating-with-the-web-editor
