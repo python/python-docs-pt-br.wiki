@@ -2,15 +2,14 @@ Seja bem-vindo(a) à página da [sprint] da [Python Brasil 2021] para a traduç�
 
 # Quando
 
-Dia: (a ser definido)
-
-Horário: (a ser definido)
+Sábado, 16 de outubro de 2021, 14–17h
+Domingo, 17 de outubro de 2021, 10–13h e 14h–17h
 
 # Onde
 
-~~Discord da Python Brasil 2021~~ nos seguintes locais:
- - Canal texto: ~~#traducao-documentacao-do-python~~
- - Mesa de voz/vídeo: ~~#traducao~~
+[Discord da Python Brasil 2021] nos seguintes locais:
+ - Canal texto: #sprint-5-chat
+ - Mesa de voz/vídeo: #sprint-5-voice
 
 # Guias
 
@@ -28,9 +27,6 @@ Antes de começar, que tal ler nosso [Guia de tradução] e o [Guia de teste]?
 
 [Python Brasil 2021]: https://2021.pythonbrasil.org.br/
 [documentação do Python]: https://docs.python.org/pt-br/
-[Discord da Python Brasil 2021]: https://discord.gg/yZe9Dtku
-[sprint]: https://pt.wikipedia.org/wiki/Sprint_(desenvolvimento_de_software)
-<!--
-[#traducao-documentacao-do-python]: https://discord.gg/pUwjFq8d
-[#traducao]: https://discord.gg/J6vhpC33
--->
+[Discord da Python Brasil 2021]: https://discord.gg/akruGGeS
+[sprint]: 
+https://pt.wikipedia.org/wiki/Sprint_(desenvolvimento_de_software)
