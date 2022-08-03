@@ -1,6 +1,6 @@
 Seja bem-vindo(a) à wiki da equipe brasileira de tradução da documentação do Python!
 
-[Participe da nossa sprint de tradução na pybr 2021!]🚀
+<!-- [Participe da nossa sprint de tradução na pybr 2021!]🚀 -->
 
 Guias:
  - [Guia de tradução]
