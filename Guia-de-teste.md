@@ -30,24 +30,24 @@ Os seguintes comandos devem estar disponíveis para os testes funcionarem:
 - `make`
 - `python3`
 
-## Configurar transifex-client
+## Configurar a ferramenta de linha de comando do Transifex
 
 Esta seção fornece os passos para configuração do `tx`, a ferramenta de linha de comando do Transifex.
 
-1. Gere um token de API no Transifex em *Configurações do Usuário > Token API*. Copie-o, pois só será mostrado uma vez!
+1. Gere um token de API no Transifex em *Definições do utilizador > Chave de API* ([link direto](https://app.transifex.com/user/settings/api/)). Copie-o imediatamente após criar, pois só será mostrado uma vez!
 2. Crie o arquivo `~/.transifexrc` com seu token de API e seu nome de usuário:
 
-```
+```ini
 [https://www.transifex.com]
-api_hostname = https://api.transifex.com
-hostname = https://www.transifex.com
-password = <seu token de API>
-username = <seu nome de usuário>
+rest_hostname = https://rest.api.transifex.com
+token         = 1/xxxxx
 ```
 
-Consulte a seção [.transifexrc em Configuration Files] para mais informações.
+Substitua `1/xxxxx` pela chave de API criada.
 
-## Clonar o repositório
+Consulte a seção [página da ferramenta tx](https://github.com/transifex/cli) para mais informações.
+
+## Clonar o repositório do projeto
 
 Escolha um diretório onde gostaria de manter a cópia local do repositório e execute:
 
@@ -55,23 +55,38 @@ Escolha um diretório onde gostaria de manter a cópia local do repositório e e
 git clone https://github.com/python/python-docs-pt-br
 ```
 
-Tenha em mente que a execução o script de compilação baixará e utilizará uma cópia do [repositório do cpython] ao lado do repositório local (isto é, `../cpython` de dentro do `python-docs-pt-br`)
+Não é necessário clonar o repositório [repositório do cpython], pois os alvos do Makefile deste projeto já fazem a clonagem automática do cpython.
 
 # Testando tradução
 
 ## Compilar a documentação traduzida
 
+> NOTA: Este comando **não** baixa traduções do Transifex. Para isso, vejo os comandos da seção a seguir.
 Dentro do diretório python-docs-pt-br, execute:
 
 ```
 make build
 ```
 
-Este comando vai instalar pacotes do PyPI, clonar o repositório cpython e demais ajustes necessários, para então compilar a documentação.
+Este comando vai instalar pacotes do PyPI, clonar o repositório cpython (Se necessário e demais ajustes necessários, para então compilar a documentação. Caso haja erro de sintaxe reStructuredText, os avisos que seriam emitidos pelo `sphinx-build` serão tratados como erros por padrão por SPHINXERRORHANDLING estar definida com a opção `-W`.
 
-Este comando **não** baixa traduções do transifex, apenas usa as traduções disponíveis no python-docs-pt-br local. Caso queira baixar do Transifex, use `make pull`, o que pode demorar 30 minutos.
+Para ter avisos apenas como avisos durante o processo de compilação, limpe o valor da variável SPHINXERRORHANDLING:
+
+```
+make build SPHINXERRORHANDLING=''
+```
 
 Avisos são, por padrão, tratados como erro. Então, havendo um erro de sintaxe ReStructuredText que é considerado aviso, será mostrado como erro.
+
+## Baixar a tradução atualizada
+
+Dentro do diretório python-docs-pt-br, execute:
+
+```sh
+make pull
+```
+
+Este comando baixar as traduções para português brasileiro da documentação do Python que estão armazenadas no Transifex. Antes disso, o comando vai preparar o ambiente instalando dependências e preparando o checkout do cpython.
 
 ## Baixar uma tradução do Transifex
 
