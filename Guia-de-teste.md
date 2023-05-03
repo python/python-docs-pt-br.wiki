@@ -62,6 +62,7 @@ Não é necessário clonar o repositório [repositório do cpython], pois os alv
 ## Compilar a documentação traduzida
 
 > NOTA: Este comando **não** baixa traduções do Transifex. Para isso, vejo os comandos da seção a seguir.
+
 Dentro do diretório python-docs-pt-br, execute:
 
 ```
@@ -72,12 +73,13 @@ Este comando vai instalar pacotes do PyPI, clonar o repositório cpython (Se nec
 
 Para ter avisos apenas como avisos durante o processo de compilação, limpe o valor da variável SPHINXERRORHANDLING:
 
-```
+```sh
 make build SPHINXERRORHANDLING=''
 ```
 
 Avisos são, por padrão, tratados como erro. Então, havendo um erro de sintaxe ReStructuredText que é considerado aviso, será mostrado como erro.
 
+Uma vez compilada a documentação, você pode [Ver a documentação no navegador].
 ## Baixar a tradução atualizada
 
 Dentro do diretório python-docs-pt-br, execute:
@@ -88,45 +90,45 @@ make pull
 
 Este comando baixar as traduções para português brasileiro da documentação do Python que estão armazenadas no Transifex. Antes disso, o comando vai preparar o ambiente instalando dependências e preparando o checkout do cpython.
 
-## Baixar uma tradução do Transifex
+## Baixar tradução de um ou mais recursos específicos do Transifex
 
-Isto é muito útil quando se deseja testar uma tradução específica que ainda não foi publicada, mas que está no Transifex.
+Em vez de baixar todas as traduções por meio do comando acima, você pode querer baixar um ou mais recursos de tradução para teste ou outro motivo.
 
 Antes de baixar a tradução, certifique-se de ter os pacotes do PyPI instalados no ambiente virtual, executando:
 
-```
+```sh
 make venv 
 ```
 
 Então, o comando é o seguinte:
 
 ```
-venv\bin\tx -fr <projeto>.<recurso>
+tx -f -l pt_BR -r <p1>.<r1> [<p2>.<r2> <p3>.<r3> ... <pn>.<rn>]
 ```
 
-sendo `<projeto>` sempre **python-newest**, que é o projeto ("versão") que deve receber tradução, e `<recurso>` o nome do recurso que você traduziu no Transifex, como **library--os**, **reference--datamodel**, **whatsnew--3_9** etc.
+sendo `<p>` referente ao projeto **python-newest**, que é o projeto ("versão") que deve receber tradução, e `<r>` o nome do recurso que você traduziu no Transifex, como **library--os**, **reference--datamodel**, **whatsnew--3_9** etc.
 
 Por exemplo, para baixar a tradução de library--os, o comando seria:
 
 ```
-venv\bin\tx -fr python-newest.library--os
+tx -f -l pt_BR -r python-newest.library--os python-newest.whatsnew--3_11
 ```
 
-Baixado com sucesso, agora você pode [Compilar a documentação traduzida]. Em seguida, pode [Servir em um servidor web local].
+Os arquivos "library/os.po" e "whatsnew/3.11.po" devem conter seu conteúdo atualizado do Transifex.
 
-## Servir em um servidor web local
+Baixado com sucesso, agora você pode [Compilar a documentação traduzida]. Em seguida, você pode [Ver a documentação no navegador].
+
+## Ver a documentação no navegador
 
 Para ver como a documentação traduzida compilada ficou, você pode iniciar um servidor web local com um simples comando.
-
-Mas antes de servir, certifique-se de [Compilar a documentação traduzida].
 
 Para servir a documentação, execute:
 
 ```
-make serve
+make htmlview
 ```
 
-Sua documentação deve estar disponível em http://localhost:8000.
+Será aberto seu navegador web na página inicial da documentação compilada localmente.
 
 ## Verificar ortografia
 
