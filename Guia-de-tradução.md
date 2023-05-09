@@ -17,8 +17,6 @@ A tradução é coordenada sob a [organização python-doc no Transifex], enquan
 
 Veja as instruções para começar a contribuir.
 
-> DICA: O comando `/tutorial` no grupo de Telegram [@pybr_i18n] fornece as instruções abaixo. Experimente!
-
 # Criar conta no Transifex
 
 1. Acesse https://www.transifex.com/
