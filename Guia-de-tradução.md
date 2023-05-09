@@ -1,4 +1,4 @@
-Sumário:
+Índice:
 - [Sobre]
 - [Criar conta no Transifex]
 - [Entrar na equipe brasileira de tradução]
@@ -20,12 +20,12 @@ Veja as instruções para começar a contribuir.
 # Criar conta no Transifex
 
 1. Acesse https://www.transifex.com/
-2. Clique em "Try for free" no canto superior da página 
+2. Clique em "Signup" no canto superior da página
 3. Preencha os seus dados no formulário de cadastro, selecione "Aderir a um projeto existente" e, em seguida, selecione seu idioma "Portuguese (Brazil) (pt_BR)".
 
 # Entrar na equipe brasileira de tradução
 
-1. Acesse https://www.transifex.com/python-doc/python-newest/
+1. Acesse https://www.transifex.com/python-doc/python-newest/ (precisa estar autenticado)
 2. Clique em "Entrar na equipe"
 3. Leia o Contrato de Licença do Colaborador (CLA) e clique em Entrar
 4. Apresente-se no grupo de Telegram [@pybr_i18n] da equipe enquanto aguarda ser aceito(a) na equipe no Transifex.
@@ -36,7 +36,7 @@ Veja as instruções para começar a contribuir.
 2. Escolha o recurso que deseja traduzir
 3. Vá traduzindo uma mensagem por vez
 
-> **Dica:** No Transifex, "projetos" têm "recurso" e cada "recurso" representa uma página da documentação do Python. Por exemplo, `library--os` é o recurso referente a [library/os.html](https://docs.python.org/pt-br/3.9/library/os.html).
+> **Dica:** No Transifex, "projetos" têm "recurso" e cada "recurso" representa uma página da documentação do Python. Por exemplo, `library--os` é o recurso referente a [library/os.html](https://docs.python.org/pt-br/3/library/os.html).
 
 # Políticas
 
