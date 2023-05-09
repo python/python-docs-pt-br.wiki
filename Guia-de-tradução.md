@@ -66,7 +66,7 @@ Veja as instruções para começar a contribuir.
 
 [PEP 545]: https://www.python.org/dev/peps/pep-0545/
 [@pybr_i18n]: https://t.me/pybr_i18n
-[organização python-doc no Transifex]: https://www.transifex.com/python-doc/
+[organização python-doc no Transifex]: https://explore.transifex.com/python-doc/
 [python-newest]: https://www.transifex.com/python-doc/python-newest/language/pt_BR/
 [glossário do Transifex]: https://www.transifex.com/python-doc/python-newest/glossary/pt_BR/
 [glossário do Python]: https://docs.python.org/pt-br/3/glossary.html
