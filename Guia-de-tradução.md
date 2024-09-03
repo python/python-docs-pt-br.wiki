@@ -50,11 +50,11 @@ Veja as instruções para começar a contribuir.
 - **Solicite revisão quando concluir.** Revisão pode melhorar a qualidade da tradução, então deixe os(as) outros(as) saberem que você terminou e peça um segundo olhar sobre ela.
 - **Converse com outros(as) tradutores(as) para decidirmos qual a melhor tradução.** Às vezes, um termo pode ter várias traduções possíveis. Na dúvida, inicie uma conversa com demais tradutores(as) para encontrar a melhor tradução
 
-## Prioridades
+# Prioridades
 
 Os seguintes módulos consideramos como alvos de tradução prioritários e, portanto, devem receber mais atenção do que outros módulos/páginas (0 tem prioridade mais alta que 2). Por favor, ajude a garantir que estejam 100% traduzido.
 
-### Prioridade 0
+## Prioridade 0
  - [bugs](https://app.transifex.com/python-doc/python-newest/translate/#pt_BR/bugs)
  - [glossary](https://app.transifex.com/python-doc/python-newest/translate/#pt_BR/glossary_)
  - [library/functions](https://app.transifex.com/python-doc/python-newest/translate/#pt_BR/library--functions)
@@ -66,11 +66,11 @@ Os seguintes módulos consideramos como alvos de tradução prioritários e, por
  - [sphinx](https://app.transifex.com/python-doc/python-newest/translate/#pt_BR/sphinx)
  - [tutorial/ (all!)](https://app.transifex.com/python-doc/python-newest/translate/#pt_BR) (procure por `tutorial--`)
 
-### Prioridade 1
+## Prioridade 1
  - [reference/ (all)](https://app.transifex.com/python-doc/python-newest/translate/#pt_BR) (procure por `reference--`)
  - [faq/ (all)](https://app.transifex.com/python-doc/python-newest/translate/#pt_BR) (procure por `faq--`)
 
-### Prioridade 2
+## Prioridade 2
  - [library/turtle](https://app.transifex.com/python-doc/python-newest/translate/#pt_BR/library--turtle)
  - [library/sys](https://app.transifex.com/python-doc/python-newest/translate/#pt_BR/library--sys)
  - [library/argparse](https://app.transifex.com/python-doc/python-newest/translate/#pt_BR/library--argparse)
