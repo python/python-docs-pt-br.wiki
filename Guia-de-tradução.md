@@ -55,6 +55,8 @@ Veja as instruções para começar a contribuir.
 - [Getting Started as a Translator] na documentação do Transifex
 - [Translating with the Web Editor] na documentação do Transifex
 - [Quick reStructuredText] -- dicas rápidas sobre RST
+- [Notas para os tradutores da versão pt-br] -- documentação histórica de tradução da comunidade brasileira com muita informação útil
+
 
 [Sobre]: #sobre
 [Criar conta no Transifex]: #criar-conta-no-transifex
@@ -64,14 +66,15 @@ Veja as instruções para começar a contribuir.
 [Recomendações]: #recomendações
 [Veja também]: #veja-também
 
-[PEP 545]: https://www.python.org/dev/peps/pep-0545/
+[PEP 545]: https://peps.python.org/pep-0545/
 [@pybr_i18n]: https://t.me/pybr_i18n
 [organização python-doc no Transifex]: https://explore.transifex.com/python-doc/
-[python-newest]: https://www.transifex.com/python-doc/python-newest/language/pt_BR/
-[glossário do Transifex]: https://www.transifex.com/python-doc/python-newest/glossary/pt_BR/
+[python-newest]: https://app.transifex.com/python-doc/python-newest/translate/#pt_BR
+[glossário do Transifex]: https://app.transifex.com/python-doc/glossary/python_global/pt_BR/
 [glossário do Python]: https://docs.python.org/pt-br/3/glossary.html
 
 
-[Getting Started as a Translator]: https://docs.transifex.com/getting-started-1/translators
-[Translating with the Web Editor]: https://docs.transifex.com/translation/translating-with-the-web-editor
+[Getting Started as a Translator]: https://help.transifex.com/en/articles/6248698-getting-started-as-a-translator
+[Translating with the Web Editor]: https://help.transifex.com/en/articles/6318216-translating-with-the-web-editor
 [Quick reStructuredText]: https://docutils.sourceforge.io/docs/user/rst/quickref.html
+[Notas para os tradutores da versão pt-br]: http://turing.com.br/pydoc/2.7/tutorial/NOTAS.html#notas-tradutores
