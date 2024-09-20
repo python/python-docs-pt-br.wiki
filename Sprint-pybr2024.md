@@ -2,7 +2,7 @@ Seja bem-vindo(a) à página da [sprint] da [Python Brasil 2024] para a traduç�
 
 # Quando
 
-A ser definido
+Segunda-feira, 21 de outubro de 2024, 11-17h
 
 <!--
 Exemplos de texto:
@@ -12,13 +12,9 @@ Domingo, 17 de outubro de 2021, 10–13h e 14h–17h
 
 # Onde
 
-A comunicação virtual ocorrerá pelos seguintes meios:
-- A ser definido
+Presencial: [WeWork Almirante Barroso](https://maps.app.goo.gl/e2KHMmvzxhSACbDy6), Av. Alm. Barroso, 81, Centro, Rio de Janeiro/RJ
 
-<!--
-Telegram [\@pybr_i18n](https://t.me/pybr_i18n)
-Algum outro?
--->
+A comunicação virtual ocorrerá no grupo de Telegram [\@pybr_i18n](https://t.me/pybr_i18n)
 
 # Guias
 
@@ -36,5 +32,4 @@ Antes de começar, que tal ler nosso [Guia de tradução] e o [Guia de teste]?
 
 [Python Brasil 2024]: https://2024.pythonbrasil.org.br/
 [documentação do Python]: https://docs.python.org/pt-br/
-[sprint]: 
-https://pt.wikipedia.org/wiki/Sprint_(desenvolvimento_de_software)
+[sprint]: https://pt.wikipedia.org/wiki/Sprint_(desenvolvimento_de_software)
