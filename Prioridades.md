@@ -1,8 +1,8 @@
-Esta página lista quais módulos são considerados alvos de tradução prioritários e, portanto, devem receber mais atenção do que outros módulos/páginas. Por favor, ajude a garantir que estejam 100% traduzido.
+Estão listadas abaixo as prioridades de tradução conforme definido pela [PEP 545] e complementarmente pela própria equipe de tradução. Por favor, ajude a garantir que estas prioridades estejam 100% traduzidas.
 
 As primeiras entradas têm maior prioridade.
 
-## Prioridade [PEP545](https://peps.python.org/pep-0545/#add-translation-to-the-language-switcher)
+## Prioridade [PEP 545]
  - [bugs](https://app.transifex.com/python-doc/python-newest/translate/#pt_BR/bugs)
  - [library/functions](https://app.transifex.com/python-doc/python-newest/translate/#pt_BR/library--functions)
  - [tutorial/ (todos!)](https://app.transifex.com/python-doc/python-newest/translate/#pt_BR) (procure por `tutorial--`)
@@ -38,3 +38,5 @@ As primeiras entradas têm maior prioridade.
  - [library/doctest](https://app.transifex.com/python-doc/python-newest/translate/#pt_BR/library--doctest)
  - [library/unittest](https://app.transifex.com/python-doc/python-newest/translate/#pt_BR/library--unittest)
  - [library/ (exceto os mencionados abaixo)](https://app.transifex.com/python-doc/python-newest/translate/#pt_BR) (procure por `library--`)
+
+[PEP 545]: https://peps.python.org/pep-0545/#add-translation-to-the-language-switcher
