@@ -1,4 +1,4 @@
-Esta página leita quais módulos são considerados alvos de tradução prioritários e, portanto, devem receber mais atenção do que outros módulos/páginas. Por favor, ajude a garantir que estejam 100% traduzido.
+Esta página lista quais módulos são considerados alvos de tradução prioritários e, portanto, devem receber mais atenção do que outros módulos/páginas. Por favor, ajude a garantir que estejam 100% traduzido.
 
 As primeiras entradas têm maior prioridade.
 
