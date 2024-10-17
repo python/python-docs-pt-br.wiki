@@ -14,7 +14,9 @@ Domingo, 17 de outubro de 2021, 10–13h e 14h–17h
 
 Presencial: [WeWork Almirante Barroso](https://maps.app.goo.gl/e2KHMmvzxhSACbDy6), Av. Alm. Barroso, 81, Centro, Rio de Janeiro/RJ
 
-A comunicação virtual ocorrerá no grupo de Telegram [\@pybr_i18n](https://t.me/pybr_i18n)
+A comunicação virtual ocorrerá nos seguintes meios:
+- sala `#traducao-documentacao` do servidor Discord [Python Brasil](https://python.us20.list-manage.com/track/click?u=c28cc0934152e0fa6cbec0b57&id=70e2cce44d&e=7b625e0f70)
+- grupo Telegram [\@pybr_i18n](https://t.me/pybr_i18n)
 
 # Guias
 
