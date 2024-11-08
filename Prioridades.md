@@ -19,6 +19,8 @@ As primeiras entradas têm maior prioridade.
 ## Prioridade 1
  - [reference/ (todos)](https://app.transifex.com/python-doc/python-newest/translate/#pt_BR) (procure por `reference--`)
  - [faq/ (todos)](https://app.transifex.com/python-doc/python-newest/translate/#pt_BR) (procure por `faq--`)
+ - [howto/ (todos)](https://app.transifex.com/python-doc/python-newest/translate/#pt_BR) (procure por `howto--`)
+ - [using/ (todos)](https://app.transifex.com/python-doc/python-newest/translate/#pt_BR) (procure por `using--`)
 
 ## Prioridade 2
  - [library/turtle](https://app.transifex.com/python-doc/python-newest/translate/#pt_BR/library--turtle)
