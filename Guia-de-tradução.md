@@ -50,12 +50,16 @@ Veja as instruções para começar a contribuir.
 - **Prefira traduzir as [Prioridades](../Prioridades).** Estas são as páginas da documentação consideradas mais importantes tanto pela [PEP 545] quanto pela própria equipe brasileira de tradução.
 - **Converse com outros(as) tradutores(as) para decidirmos qual a melhor tradução.** Às vezes, um termo pode ter várias traduções possíveis. Na dúvida, inicie uma conversa com demais tradutores(as) para encontrar a melhor tradução
 
+# Notas (boas práticas e convenções)
+
+- `import` [Notas para os tradutores da versão pt-br] -- documentação histórica de tradução da comunidade brasileira com muita informação úti
+- No caso de referências externas manter o título no idioma original.
+
 # Veja também
 
 - [Getting Started as a Translator] na documentação do Transifex
 - [Translating with the Web Editor] na documentação do Transifex
-- [Quick reStructuredText] -- dicas rápidas sobre RST
-- [Notas para os tradutores da versão pt-br] -- documentação histórica de tradução da comunidade brasileira com muita informação útil
+- [Quick reStructuredText] -- dicas rápidas sobre RSTl
 
 
 [Sobre]: #sobre
