@@ -59,7 +59,7 @@ Veja as instruções para começar a contribuir.
 
 - [Getting Started as a Translator] na documentação do Transifex
 - [Translating with the Web Editor] na documentação do Transifex
-- [Quick reStructuredText] -- dicas rápidas sobre RSTl
+- [Quick reStructuredText] -- dicas rápidas sobre RST
 
 
 [Sobre]: #sobre
@@ -81,4 +81,4 @@ Veja as instruções para começar a contribuir.
 [Getting Started as a Translator]: https://help.transifex.com/en/articles/6248698-getting-started-as-a-translator
 [Translating with the Web Editor]: https://help.transifex.com/en/articles/6318216-translating-with-the-web-editor
 [Quick reStructuredText]: https://docutils.sourceforge.io/docs/user/rst/quickref.html
-[Notas para os tradutores da versão pt-br]: http://turing.com.br/pydoc/2.7/tutorial/NOTAS.html#notas-tradutores
+[Notas para os tradutores da versão pt-br]: http://turing.net.br/pydoc/2.7/tutorial/NOTAS.html#notas-tradutores
