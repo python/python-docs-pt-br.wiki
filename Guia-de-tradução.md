@@ -47,7 +47,7 @@ Veja as instruções para começar a contribuir.
 
 - **Informe em nosso grupo de Telegram [@pybr_i18n], para ciência de tradutores(as), qual módulo você vai começar a traduzir.** Desta forma, podemos evitar conflitos de esforços de tradução.
 - **Solicite revisão quando concluir.** Revisão pode melhorar a qualidade da tradução, então deixe os(as) outros(as) saberem que você terminou e peça um segundo olhar sobre ela.
-- **Prefira traduzir as [Prioridades](../Prioridades).** Estas são as páginas da documentação consideradas mais importantes tanto pela [PEP 545] quanto pela própria equipe brasileira de tradução.
+- **Prefira traduzir as [Prioridades](https://github.com/python/python-docs-pt-br/wiki/Prioridades).** Estas são as páginas da documentação consideradas mais importantes tanto pela [PEP 545] quanto pela própria equipe brasileira de tradução.
 - **Converse com outros(as) tradutores(as) para decidirmos qual a melhor tradução.** Às vezes, um termo pode ter várias traduções possíveis. Na dúvida, inicie uma conversa com demais tradutores(as) para encontrar a melhor tradução
 
 # Notas (boas práticas e convenções)
