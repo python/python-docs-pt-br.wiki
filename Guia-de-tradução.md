@@ -25,15 +25,15 @@ Veja as instruções para começar a contribuir.
 
 # Entrar na equipe brasileira de tradução
 
-1. Acesse https://www.transifex.com/python-doc/python-newest/ (precisa estar autenticado)
+1. Acesse https://app.transifex.com/python-doc/python-newest/ 
 2. Clique em "Entrar na equipe"
 3. Leia o Contrato de Licença do Colaborador (CLA) e clique em Entrar
 4. Apresente-se no grupo de Telegram [@pybr_i18n] da equipe enquanto aguarda ser aceito(a) na equipe no Transifex.
 
 # Como traduzir
 
-1. Acesse https://www.transifex.com/python-doc/python-newest/language/pt_BR/
-2. Escolha o recurso que deseja traduzir
+1. Acesse https://app.transifex.com/python-doc/python-newest/language/pt_BR/ (se você ainda tiver entrado na equipe, dará um erro de 404. Dá um toque no telegram pra resolvermos isso)
+2. Escolha o recurso que deseja traduzir (veja as [Prioridades](https://github.com/python/python-docs-pt-br/wiki/Prioridades))
 3. Vá traduzindo uma mensagem por vez
 
 > **Dica:** No Transifex, "projetos" têm "recurso" e cada "recurso" representa uma página da documentação do Python. Por exemplo, `library--os` é o recurso referente a [library/os.html](https://docs.python.org/pt-br/3/library/os.html).
