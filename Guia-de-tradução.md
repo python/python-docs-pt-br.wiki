@@ -20,7 +20,7 @@ Veja as instruções para começar a contribuir.
 # Criar conta no Transifex
 
 1. Acesse https://www.transifex.com/
-2. Clique em "Signup" no canto superior da página
+2. Clique em "Login" no canto superior da página
 3. Preencha os seus dados no formulário de cadastro, selecione "Aderir a um projeto existente" e, em seguida, selecione seu idioma "Portuguese (Brazil) (pt_BR)".
 
 # Entrar na equipe brasileira de tradução
