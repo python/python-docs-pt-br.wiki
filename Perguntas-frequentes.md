@@ -36,7 +36,7 @@ Para localizar a string com essa mensagem você pode usar o filtro `occurrence:1
 Isso não é um filtro restrito: `occurrence:10` vai filtrar linhas que contenha a string `10` na numeração (`10`, `101`, `1020` e assim por diante). Mas isso já ajuda bastante. Se necessário, você pode aplicar outros filtros em conjuntos. 
 
 # Como decidir qual palavra usar na tradução?
-O primeiro passo é olhar o glossário. Se essa palavra já existir lá com tradução, basta usá-lá.
+O primeiro passo é olhar o glossário. Se essa palavra já existir lá com tradução, basta usá-la.
 Caso a tradução não exista, deve-se discutir no [grupo no Telegram](https://t.me/pybr_i18n). Para decidir, costumamos usar algumas fontes de consulta, que além de termos em si, podem conter orientações gerais (sem nenhum ordem em especial)  : 
 * [Notas para os tradutores da versão pt-br](http://turing.net.br/pydoc/2.7/tutorial/NOTAS.html#notas-tradutores) -- documentação histórica de tradução da comunidade brasileira com muita informação útil
 * [Notas sobre escrita de textos na área de Sistemas de Computação na língua de Camões do professor da USP Fábio Kon](https://www.ime.usp.br/~kon/Alunos/traducao.html)
