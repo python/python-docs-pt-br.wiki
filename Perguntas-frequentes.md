@@ -1,5 +1,5 @@
 # Todos os termos que estiverem entre frases não devem ser traduzidos, correto?
-Não é exatamente assim sobre a crase. Em alguns casos, os papéis ou "roles" fazem referência a outro ponto da documentação, como em `:ref:`, `:class:. `:func:` e muito mais. No caso do `:term:`, é feita referência a um termo do glossário, de forma que deve-se sim traduzir. Porém é necessário observar algumas questões:
+Não é exatamente assim sobre a crase. Em alguns casos, os [papéis](https://www.sphinx-doc.org/pt-br/master/usage/restructuredtext/roles.html) ou "roles" fazem referência a outro ponto da documentação, como em `:ref:`, `:class:. `:func:` e muito mais. No caso do `:term:`, é feita referência a um termo do glossário, de forma que deve-se sim traduzir. Porém é necessário observar algumas questões:
 
 **Primeiro caso:**
 ```rst
