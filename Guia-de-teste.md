@@ -1,40 +1,53 @@
-Este é um guia de teste da tradução da documentação do Python.
+Este é um guia de teste local da tradução da documentação do Python.
 
-Testar a tradução, em que pese não ser obrigatório, ajuda a garantir tradução conforme contexto, a garantir a correta conjugação verbal em cada caso, a evitar erros de sintaxe ReStructuredText e outros erros.
+Testar a tradução, em que pese não ser obrigatório, ajuda a garantir tradução conforme contexto, permite realizar diagnósticos de erros inusitados, a evitar erros de sintaxe reStructuredText (reST) e outros erros.
+
+Conteúdo:
 
 - [Preparando o ambiente]
   - [Sistema operacional]
-  - [Instalar programas necessários]
-  - [Configurar transifex-client]
-  - [Clonar o repositório]
-- [Testando tradução]
-  - [Compilar a documentação traduzida]
-  - [Baixar uma tradução do Transifex]
-  - [Servir em um servidor web local]
-  - [Verificar ortografia]
-    - [make spell]
-    - [pospell]
+  - [Instalando programas necessários]
+  - [Instalando a ferramenta de CLI do Transifex]
+  - [Criando um ambiente virtual]
+- [Testando a tradução com os scripts]
+  - [Entrando no ambiente virtual]
+  - [Definindo variáveis de ambiente]
+  - [setup.sh - preparando checkouts locais e instalando pacotes Python]
+  - [build.sh - gerando a documentação e relatando erros]
+  - [lint.sh - diversas verificações de reStructuredText]
+  - [generate_templates.sh - gerando novos POT e atualizando .tx/config]
+  - [pull_translations.sh - baixando traduções]
+- [Testando a tradução de outras formas]
+  - [Obtendo branches com as traduções]
+  - [Encontrando e removendo caracteres de espaço de largura zero]
+  - [Verificações ortográficas]
 
 # Preparando o ambiente
 
 ## Sistema operacional
 
-Atualmente, a maioria destas instruções são compatíveis apenas com Linux, de forma que Windows e macOS não funcionarão sem ajustes no sistema (não testados e, portanto, não abordados aqui).
+Atualmente, os scripts são feitos pensando no uso em ambientes com Linux. No Windows, você pode precisar usar WSL (Subsistema do Windows para Linux) ou o Git Bash (emulador de terminal incluso no Git para Windows). O macOS, apesar de ser um "primo" originado Unix, pode ter suas diferenças ao ambiente Linux esperado, de forma que o nível de compatibilidade é desconhecida.
 
-## Instalar programas necessários
+## Instalando programas necessários
 
-Os seguintes comandos devem estar disponíveis para os testes funcionarem:
+Os seguintes comandos devem estar disponíveis, presumidamente por pacotes do sistema, para os testes funcionarem:
 
 - `msgcat` e outras ferramentas incluídas no Gettext (normalmente já instalado nas distros Linux)
 - `git`
 - `make`
 - `python3`
 
-## Configurar a ferramenta de linha de comando do Transifex
+## Instalando a ferramenta de CLI do Transifex
 
-Esta seção fornece os passos para configuração do `tx`, a ferramenta de linha de comando do Transifex.
+Esta seção fornece os passos para configuração do `tx`, a ferramenta de linha de comando do Transifex (referido como "Transifex CLI tool" em inglês).
 
-1. Gere um token de API no Transifex em *Definições do utilizador > Chave de API* ([link direto](https://app.transifex.com/user/settings/api/)). Copie-o imediatamente após criar, pois só será mostrado uma vez!
+1. Instale a ferramenta com:
+
+```shell
+curl -o- https://raw.githubusercontent.com/transifex/cli/master/install.sh | bash
+```
+
+1. Gere um token de API no Transifex em *Configurações do usuário > Token da API* ([link direto]). Copie-o imediatamente após criar, pois só será mostrado uma vez!
 2. Crie o arquivo `~/.transifexrc` com seu token de API e seu nome de usuário:
 
 ```ini
@@ -43,144 +56,195 @@ rest_hostname = https://rest.api.transifex.com
 token         = 1/xxxxx
 ```
 
-Substitua `1/xxxxx` pela chave de API criada.
+Substitua `1/xxxxx` pelo token de API criada.
 
-Consulte a seção [página da ferramenta tx](https://github.com/transifex/cli) para mais informações.
+Consulte a seção [página da ferramenta tx] para mais informações.
 
-## Clonar o repositório do projeto
+## Criando um ambiente virtual
 
-Escolha um diretório onde gostaria de manter a cópia local do repositório e execute:
+Os scripts esperam que você tenha ativado um ambiente virtual. Então, vamos criar um.
 
-```
-git clone https://github.com/python/python-docs-pt-br
-```
+No comando abaixo, é criado um ambiente virtual em ~/venv (na pasta pessoal do usuário):
 
-Não é necessário clonar o repositório [repositório do cpython], pois os alvos do Makefile deste projeto já fazem a clonagem automática do cpython.
-
-# Testando tradução
-
-## Compilar a documentação traduzida
-
-> NOTA: Este comando **não** baixa traduções do Transifex. Para isso, vejo os comandos da seção a seguir.
-
-Dentro do diretório python-docs-pt-br, execute:
-
-```
-make build
+```shell
+python3 -m venv ~/venv
 ```
 
-Este comando vai instalar pacotes do PyPI, clonar o repositório cpython (Se necessário e demais ajustes necessários, para então compilar a documentação. Caso haja erro de sintaxe reStructuredText, os avisos que seriam emitidos pelo `sphinx-build` serão tratados como erros por padrão por SPHINXERRORHANDLING estar definida com a opção `-W`.
+# Testando a tradução com os scripts
 
-Para ter avisos apenas como avisos durante o processo de compilação, limpe o valor da variável SPHINXERRORHANDLING:
+O repositório python-docs-pt-br contém vários scripts Shell e Python dentro do diretório 'scripts'. A seguir, segue uma sequência de instruções de preparação até efetivamente testar.
 
-```sh
-make build SPHINXERRORHANDLING=''
+## Entrando no ambiente virtual
+
+Ative o ambiente virtual criado antes de realizar as instruções abaixo:
+
+```shell
+source ~/venv/bin/activate
 ```
 
-Avisos são, por padrão, tratados como erro. Então, havendo um erro de sintaxe ReStructuredText que é considerado aviso, será mostrado como erro.
+## Definindo variáveis de ambiente
 
-Uma vez compilada a documentação, você pode [Ver a documentação no navegador].
-## Baixar a tradução atualizada
+Feitos para terem flexibilidade, esses scripts esperam que certas variáveis de ambiente estejam definidas para funcionarem. São elas:
 
-Dentro do diretório python-docs-pt-br, execute:
+* `PYDOC_LANGUAGE`: código do idioma no formato `ll` ou `ll_CC` (válido para a [confval 'language'] do Sphinx). Use `pt_BR` para português brasileiro. Poderia ser `es`, `fr`, `zh_CN`, etc.
+* `PYDOC_REPO`: URL do repositório. Use `https://github.com/python/python-docs-pt-br` para português brasileiro.
+* `PYDOC_TX_PROJECT`: slug (nome para URL) do projeto de tradução no Transifex. Para o mais recente, use `python-newest`. Para outras versões, use a versão sem ponto, como `python-313`, `python-312` etc.
+* `PYDOC_VERSION`: a versão do Python cuja documentação você quer traduzir. Por exemplo, você deve usar `PYDOC_VERSION` como `3.13` caso tenha optado `PYDOC_TX_PROJECT` como `python-313`. Por outro lado, a versão usada para o `python-newest` muda de tempo em tempo, então certifique-se de que bate ao projeto com a versão.
 
-```sh
-make pull
+Uma forma de simplificar o processo é criar um .env, colocar os valores exportados dentro e carregá-los para fazer com que essas variáveis estejam disponíveis. Por exemplo, criar um `.env` contendo:
+
+```shell
+# .env
+export PYDOC_LANGUAGE=pt_BR
+export PYDOC_REPO=https://github.com/python/python-docs-pt-br
+export PYDOC_TX_PROJECT=python-newest
+export PYDOC_VERSION=3.14
 ```
 
-Este comando baixar as traduções para português brasileiro da documentação do Python que estão armazenadas no Transifex. Antes disso, o comando vai preparar o ambiente instalando dependências e preparando o checkout do cpython.
+Então, basta carregá-lo:
 
-## Baixar tradução de um ou mais recursos específicos do Transifex
-
-Em vez de baixar todas as traduções por meio do comando acima, você pode querer baixar um ou mais recursos de tradução para teste ou outro motivo.
-
-Antes de baixar a tradução, certifique-se de ter os pacotes do PyPI instalados no ambiente virtual, executando:
-
-```sh
-make venv 
+```shell
+source .env
 ```
 
-Então, o comando é o seguinte:
+## setup.sh - preparando checkouts locais e instalando pacotes Python
 
 ```
-tx -f -l pt_BR -r <p1>.<r1> [<p2>.<r2> <p3>.<r3> ... <pn>.<rn>]
+./scripts/setup.sh
 ```
 
-sendo `<p>` referente ao projeto **python-newest**, que é o projeto ("versão") que deve receber tradução, e `<r>` o nome do recurso que você traduziu no Transifex, como **library--os**, **reference--datamodel**, **whatsnew--3_9** etc.
+Executar esse script (assim mesmo, sem argumentos) vai:
+- clonar cpython na versão desejada,
+- clonar o repositório de tradução (python-docs-pt-br ou outro idioma escolhido) no local correto e na versão desejada para passos seguintes,
+- usar `pip` para instalar dependências,
+- preparar dependências e ambiente do cpython
+- vai avisar se o ambiente virtual anteriormente informado não tiver sido ativado
+- vai avisar se `tx`, a ferramenta de CLI do Transifex, não estiver disponível
 
-Por exemplo, para baixar a tradução de library--os, o comando seria:
+CPython será clonado para o diretório `cpython`, e o repositório de tradução será clonado para `cpython/Doc/locales/${PYDOC_LANGUAGE}/LC_MESSAGES` (portanto, se `${PYDOC_LANGUAGE}` for `pt_BR`, é o que comporá o caminho do diretório). Essa disposição de pastas é necessária para gerar a documentação traduzida.
 
-```
-tx -f -l pt_BR -r python-newest.library--os python-newest.whatsnew--3_11
-```
 
-Os arquivos "library/os.po" e "whatsnew/3.11.po" devem conter seu conteúdo atualizado do Transifex.
-
-Baixado com sucesso, agora você pode [Compilar a documentação traduzida]. Em seguida, você pode [Ver a documentação no navegador].
-
-## Ver a documentação no navegador
-
-Para ver como a documentação traduzida compilada ficou, você pode iniciar um servidor web local com um simples comando.
-
-Para servir a documentação, execute:
+## build.sh - gerando a documentação e relatando erros
 
 ```
-make htmlview
+./scripts/build.sh
 ```
 
-Será aberto seu navegador web na página inicial da documentação compilada localmente.
+Gera a documentação traduzida em HTML usando `sphinx-build` por meio do `make`, que usa o arquivo Makefile em `cpython/Doc`.
 
-## Verificar ortografia
+Avisos relacionados a erros de sintaxe reStructuredText são emitidos neste processo, o que é útil para identificar e corrigir. O arquivo de log `logs/sphinxwarnings.txt` contém os erros da última execução do script, se houver.
 
-Erros de escrita acontecem, então é sempre interessante fazer uma varredura na documentação para encontrá-los e corrigi-los.
+A documentação gerada é armazenada em `cpython/Doc/build/html/`.
 
-Veja a seguir algumas formas de fazer esta verificação.
+Você pode abrir as páginas geradas com, por exemplo, `firefox cpython/Doc/build/html/glossary.html`.
 
-### make spell
-
-Para verificar ortografia de toda a documentação traduzida, basta executar:
+## lint.sh - diversas verificações de reStructured Text 
 
 ```
-make spell
+./scripts/lint.sh
 ```
 
-Uma vez terminada a operação, um diretório `.pospell` listará os erros de escrita da seguinte forma:
-- `.pospell/typos.txt`: um arquivo texto com todos os erros de escrita encontrados, mostrando apenas uma vez cada ocorrência de erro.
-- `.pospell/out/<nome-arquivo>.txt`: um arquivo txt para cada arquivo .po disponível no diretório python-docs-pt-br, listando os erros de escrita do respectivo arquivo .po.
+Esse comando usa [sphinx-lint] para realizar uma série de verificações de erros de tradução conhecidos em arquivos PO com tradução de reStructuredText. Problemas encontrados são armazenados em `logs/sphinxlint.txt`.
 
-### pospell
+Vantagem desse script em comparação a executar sphinx-lint diretamente:
+- Não precisa de passar argumentos. O diretório `cpython/Doc/locales/${PYDOC_LANGUAGE}/LC_MESSAGES` é estático e é usado por padrão.
+- Não precisa ficar desabilitando 'unnecessary-parentheses' em versões anteriores a 3.12. Somente a partir da versão 3.12 do Python que a documentação em inglês corrigiu a verificação de parênteses desnecessários, então nas versões 3.11 usar sphinx-lint resulta em uma saída muito poluída.
 
-Para verificar a ortografia de apenas um arquivo, em vez de verificar toda documentação com [make spell], pode-se usar a ferramenta pospell:
+## generate_templates.sh - gerando novos POT e atualizando .tx/config
 
-```
-venv\bin\pospell -l pt_BR -p dict <nome-do-arquivo>.po
-```
-
-sendo `dict` o nome do arquivo de dicionário localizado no repositório python-docs-pt-br, e `<nome-do-arquivo>.po` o arquivo .po que você deseja testar.
-
-Por exemplo, seu quiser verificar a ortografia da biblioteca **os**, cuja tradução encontra-se em `library/os.po`, o comando seria:
-
-```
-venv\bin\pospell -l pt_BR -p dict library/os.po
+```shell
+./scripts/generate_templates.sh
 ```
 
-O resultado será emitida para a saída padrão (stdout).
+Este script interage com a documentação do CPython e com sphinx-intl para termos um .tx/config atualizado. Isso é fundamental para garantir que ao baixar traduções do Transifex, haja o correto mapeamente de novos recursos (isto é, `libary--os`, `whatsnew/changelog` e demais alvos de tradução dentro de projetos no Transifex).
+
+Tal finalidade pode não ser tão necessária, tendo em vista termos rotina diária no GitHub Actions que faz essa atualização. Mesmo assim, você pode querer ter os arquivos POT localmente.
+
+Os arquivos POT gerados encontram-se em `cpython/Doc/build/gettext` e o arquivo de configuração do Transifex fica em `cpython/Doc/locales/${PYDOC_LANGUAGE}/LC_MESSAGES/.tx/config`.
+
+## pull_translations.sh - baixando traduções
+
+```shell
+./scripts/pull_translations.sh
+```
+
+Baixa toda tradução da versão selecionada se nenhum argumento é passado. "De baixo do capô", é usado o comando `tx pull` com mais alguns parâmetros para interagir com o Transifex.
+
+Também é possível baixar somente uma ou mais traduções específicas apenas especificando os nomes dos respectivos arquivos PO.
+
+Por exemplo, executar:
+
+```shll
+./scripts/pull_translations.sh library/os.po
+```
+
+baixará traduções do recurso `library--os` do Transifex do projeto selecionado (por exemplo, `python-newest`).
+
+A tradução baixada estará disponível em `cpython/Doc/locales/${PYDOC_LANGUAGE}/LC_MESSAGES/library/os.po`. Com isso, você pode fazer testes como gerar nova documentação com o script `./scripts/build.sh` ou verificar ortografia com `./scripts/lint.sh`.
+
+# Testando a tradução de outras formas
+
+Os scripts contidos no repositório python-docs-pt-br têm o propósito de serem facilitadores. Mas isso não impede trabalhar de outras formas.
+
+## Obtendo branches com as traduções
+
+Você deve ter notado que o branch main não tem traduções, pois essas ficam em branches exclusivos para cada versão. Por exemplo, branch `3.14` contém traduções para a versão 3.14 do Python.
+
+Recomendação: clonar o repositório no branch main, e dentro clonar outros branches em subdiretórios. Desta forma, você tem acesso aos scripts, mas também ao branch diretamente, para quando/se quiser.
+
+```shell
+git clone --single-branch --branch main https://github.com/python/python-docs-pt-br
+git clone --single-branch --branch 3.14 https://github.com/python/python-docs-pt-br python-docs-pt-br/3.14
+```
+
+## Encontrando e removendo caracteres de espaço de largura zero
+
+Uma ou mais traduções de máquinas parecem adicionar caractere de espaço de largura zero após algumas letras s.
+
+Problema: Apesar de estranho, não parece ser malicioso. Seu único impacto conhecido é atrapalhar o casamento da tradução de um termo com respectiva entrada no glossário, gastando tempo do tradutor tentando encontrar onde teria errado na tradução.
+
+Exemplo: "local variables" está prevista como "variáveis locais" no glossário. Um caractere de espaço de largura zero após o primeiro "s", imediatamente após a palavra "variáveis", atrapalharia o Transifex casar a tradução como correta para "local variables".
+
+Solução: Remover ocorrências `\xe2\x80\x8b` com comandos como:
+
+```shell
+sed -i 's/\xe2\x80\x8b//g' caminho/para/arquivo.po
+```
+
+## Verificações ortográficas
+
+[pospell] é a ferramenta para isso, mas sem ser passado um dicionário personalizado a saída é impossível de ler -- muito falso positivo.
+
+Atualmente temos uma solução no forno que deve simplificar este processo, tendo em visto que ela já inclui dicionários e script para facilitar este processo. Veja mais na [pull request #273].
+
+
+
 
 [Preparando o ambiente]: #preparando-o-ambiente
 [Sistema operacional]: #sistema-operacional
-[Instalar programas necessários]: #instalar-programas-necessários
-[Configurar transifex-client]:
-#configurar-transifex-client
-[Clonar o repositório]: #clonar-o-repositório
-[Testando tradução]: #testando-tradução
-[Compilar a documentação traduzida]: #compilar-a-documentação-traduzida
-[Baixar uma tradução do Transifex]: #baixar-uma-tradução-do-transifex
-[Servir em um servidor web local]: #servir-em-um-servidor-web-local
-[Verificar ortografia]: #verificar-ortografia
-[make spell]: #make-spell
-[pospell]: #pospell
+[Instalando programas necessários]: #instalando-programas-necessários
+[Instalando a ferramenta de CLI do Transifex]: #instalando-a-ferramenta-de-cli-do-transifex
+[Criando um ambiente virtual]: criando-um-ambiente-virtual
+[Testando a tradução com os scripts]: #testando-a-tradução-com-os-scripts
+[Entrando no ambiente virtual]: #entranndo-no-ambiente-virtual
+[Definindo variáveis de ambiente]: #definindo-variáveis-de-ambiente
+[setup.sh - preparando checkouts locais e instalando pacotes Python]: #setupsh---preparando-checkouts-locais-e-instalando-pacotes-python
+[build.sh - gerando a documentação e relatando erros]: #buildsh---gerando-a-documentação-e-relatando-erros
+[lint.sh - diversas verificações de reStructuredText]: #lintsh---diversas-verificações-de-restructuredtext
+[generate_templates.sh - gerando novos POT e atualizando .tx/config]: #generate_templatessh---gerando-novos-pot-e-atualizando-txconfig
+[pull_translations.sh - baixando traduções]: #pull_translationssh---baixando-traduções
+[Testando a tradução de outras formas]: #testando-a-tradu%C3%A7%C3%A3o-de-outras-formas
+[Obtendo branches com as traduções]: #obtendo-branches-com-as-traduções
+[Encontrando e removendo caracteres de espaço de largura zero]: #encontrando-e-removendo-caracteres-de-espaço-de-largura-zero
+[Verificações ortográficas]: #verificações-ortográficas
 
 
-[.transifexrc em Configuration Files]: https://docs.transifex.com/client/client-configuration#~/-transifexrc
+[sphinx-lint]: https://github.com/sphinx-contrib/sphinx-lint
+[potodo]: https://git.afpy.org/AFPy/potodo
+[pospell]: https://git.afpy.org/AFPy/pospell
+[página da ferramenta tx]: https://github.com/transifex/cli
 
-[repositório do cpython]: https://github.com/python/cpython
+
+[link direto]: https://app.transifex.com/user/settings/api/
+[confval 'language']: https://www.sphinx-doc.org/pt-br/master/usage/configuration.html#confval-language
+[pull request #273]: https://github.com/python/python-docs-pt-br/pull/273
