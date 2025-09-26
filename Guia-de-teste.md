@@ -8,9 +8,10 @@ Conteúdo:
   - [Sistema operacional]
   - [Instalando programas necessários]
   - [Instalando a ferramenta de CLI do Transifex]
-  - [Criando um ambiente virtual]
+  - [Clonando o repositório]
+  - [Entrando no diretório do repositório]
+  - [Criando e entrando em um ambiente virtual]
 - [Testando a tradução com os scripts]
-  - [Entrando no ambiente virtual]
   - [Definindo variáveis de ambiente]
   - [setup.sh - preparando checkouts locais e instalando pacotes Python]
   - [build.sh - gerando a documentação e relatando erros]
@@ -60,27 +61,41 @@ Substitua `1/xxxxx` pelo token de API criada.
 
 Consulte a seção [página da ferramenta tx] para mais informações.
 
-## Criando um ambiente virtual
+## Clonando o repositório
 
-Os scripts esperam que você tenha ativado um ambiente virtual. Então, vamos criar um.
+Para ter acesso aos scripts usados mais abaixo, obtenha o repositório python-docs-pt-br com:
 
-No comando abaixo, é criado um ambiente virtual em ~/venv (na pasta pessoal do usuário):
+```
+git clone https://github.com/python/python-docs-pt-br
+```
+
+## Entrando no diretório do repositório
+
+Certifique-se de estar no diretório onde você clonou o repositório python-docs-pt-br para conseguir realizar as próximas instruções:
 
 ```shell
-python3 -m venv ~/venv
+cd python-docs-pt-br
+```
+
+## Criando e entrando em um ambiente virtual
+
+Os scripts esperam que você tenha um ambiente virtual ativado para facilitar o controle de pacotes Python instalados.
+
+Primeiro passo, crie o ambiente virtual. Caso você já tenha, pode pular para o comando seguinte (ativação). Aqui é usado o diretório .venv (diretório atual, pasta oculta) como diretório do ambiente virtual, mas sinta-se à vontade para usar em outro local.
+
+```shell
+python3 -m venv .venv
+```
+
+O ambiente virtual criado, agora ative-o para poder realizar as instruções das próximas seções:
+
+```shell
+source .venv/bin/activate
 ```
 
 # Testando a tradução com os scripts
 
 O repositório python-docs-pt-br contém vários scripts Shell e Python dentro do diretório 'scripts'. A seguir, segue uma sequência de instruções de preparação até efetivamente testar.
-
-## Entrando no ambiente virtual
-
-Ative o ambiente virtual criado antes de realizar as instruções abaixo:
-
-```shell
-source ~/venv/bin/activate
-```
 
 ## Definindo variáveis de ambiente
 
@@ -224,9 +239,10 @@ Atualmente temos uma solução no forno que deve simplificar este processo, tend
 [Sistema operacional]: #sistema-operacional
 [Instalando programas necessários]: #instalando-programas-necessários
 [Instalando a ferramenta de CLI do Transifex]: #instalando-a-ferramenta-de-cli-do-transifex
-[Criando um ambiente virtual]: criando-um-ambiente-virtual
+[Clonando o repositório]: #clonando-o-repositório
+[Entrando no diretório do repositório]: #entrando-no-diretório-do-repositório
+[Criando e entrando em um ambiente virtual]: criando-e-entrando-um-ambiente-virtual
 [Testando a tradução com os scripts]: #testando-a-tradução-com-os-scripts
-[Entrando no ambiente virtual]: #entranndo-no-ambiente-virtual
 [Definindo variáveis de ambiente]: #definindo-variáveis-de-ambiente
 [setup.sh - preparando checkouts locais e instalando pacotes Python]: #setupsh---preparando-checkouts-locais-e-instalando-pacotes-python
 [build.sh - gerando a documentação e relatando erros]: #buildsh---gerando-a-documentação-e-relatando-erros
