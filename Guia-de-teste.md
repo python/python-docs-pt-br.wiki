@@ -42,6 +42,8 @@ Os seguintes comandos devem estar disponíveis, presumidamente por pacotes do si
 
 Esta seção fornece os passos para configuração do `tx`, a ferramenta de linha de comando do Transifex (referido como "Transifex CLI tool" em inglês).
 
+Esta ferramenta é um requisito para que [generate_templates.sh](https://github.com/python/python-docs-pt-br/wiki/Guia-de-teste#generate_templatessh---gerando-novos-pot-e-atualizando-txconfig) possa gerar .tx/config e para que [pull_translations.sh](https://github.com/python/python-docs-pt-br/wiki/Guia-de-teste#pull_translationssh---baixando-traduções) possa baixar traduções. Sua presença não é obrigatória para, por exemplo, construir a documentação, mas estes dois scripts, detalhados mais abaixo, não vão funcionar sem ela.
+
 1. Instale a ferramenta com:
 
 ```shell
