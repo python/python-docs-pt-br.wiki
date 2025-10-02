@@ -173,7 +173,9 @@ Vantagem desse script em comparação a executar sphinx-lint diretamente:
 ./scripts/generate_templates.sh
 ```
 
-Este script interage com a documentação do CPython e com sphinx-intl para termos um .tx/config atualizado. Isso é fundamental para garantir que ao baixar traduções do Transifex, haja o correto mapeamente de novos recursos (isto é, `libary--os`, `whatsnew/changelog` e demais alvos de tradução dentro de projetos no Transifex).
+Este script interage com a documentação do CPython e com sphinx-intl para termos um .tx/config atualizado. Isso é fundamental para garantir que ao baixar traduções do Transifex, haja o correto mapeamento de todos os atuais recursos (isto é, `libary--os`, `whatsnew/changelog` e demais alvos de tradução dentro de projetos no Transifex).
+
+> **NOTA**: esse script requer que a ferramenta `tx` esteja presente para interagir com Transifex. Se você não a instalou na seção [Instalando a ferramenta de CLI do Transifex], faça-o agora para usar esse script.
 
 Tal finalidade pode não ser tão necessária, tendo em vista termos rotina diária no GitHub Actions que faz essa atualização. Mesmo assim, você pode querer ter os arquivos POT localmente.
 
@@ -186,6 +188,8 @@ Os arquivos POT gerados encontram-se em `cpython/Doc/build/gettext` e o arquivo 
 ```
 
 Baixa toda tradução da versão selecionada se nenhum argumento é passado. "De baixo do capô", é usado o comando `tx pull` com mais alguns parâmetros para interagir com o Transifex.
+
+> **NOTA**: esse script requer que a ferramenta `tx` esteja presente para interagir com Transifex. Se você não a instalou na seção [Instalando a ferramenta de CLI do Transifex], faça-o agora para usar esse script.
 
 Também é possível baixar somente uma ou mais traduções específicas apenas especificando os nomes dos respectivos arquivos PO.
 
