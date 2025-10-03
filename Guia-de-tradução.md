@@ -9,7 +9,7 @@
 
 # Sobre
 
-A tradução da documentação do Python para outros idiomas ocorria de forma não oficial (inclusive português brasileiro, veja https://wiki.python.org.br/PythonDoc e http://turing.com.br/pydoc/2.7/), até que a [PEP 545] apresentou uma organização que permitisse publicar versões traduzidas da documentação sob o endereço oficial da Documentação do Python, https://docs.python.org.
+A tradução da documentação do Python para outros idiomas ocorria de forma não oficial (inclusive português brasileiro, veja https://wiki.python.org.br/PythonDoc e http://turing.net.br/pydoc/2.7/), até que a [PEP 545] apresentou uma organização que permitisse publicar versões traduzidas da documentação sob o endereço oficial da Documentação do Python, https://docs.python.org.
 
 A partir da PEP 545, cada equipe de idioma tem um repositório de arquivos de tradução. Toda noite, os arquivos de tradução deste repositório são obtidas para gerar uma documentação traduzida para ser publicada no docs.python.org.
 
