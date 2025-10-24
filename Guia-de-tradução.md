@@ -52,7 +52,7 @@ Veja as instruções para começar a contribuir.
 
 # Notas (boas práticas e convenções)
 
-- `import` [Notas para os tradutores da versão pt-br] -- documentação histórica de tradução da comunidade brasileira com muita informação úti
+- [Notas para os tradutores da versão pt-br] -- documentação histórica de tradução da comunidade brasileira com muita informação útiL
 - No caso de referências externas manter o título no idioma original.
 
 # Veja também
