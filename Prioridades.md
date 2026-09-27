@@ -4,16 +4,16 @@ As primeiras entradas têm maior prioridade.
 
 ## Prioridade [PEP 545]
  - [bugs](https://app.transifex.com/python-doc/python-newest/translate/#pt_BR/bugs)
- - [library/functions](https://app.transifex.com/python-doc/python-newest/translate/#pt_BR/library--functions)
+ - [builtins/functions](https://app.transifex.com/python-doc/python-newest/translate/#pt_BR/builtins--functions)
  - [tutorial/ (todos!)](https://app.transifex.com/python-doc/python-newest/translate/#pt_BR) (procure por `tutorial--`)
 
 ## Prioridade 0
  - [glossary](https://app.transifex.com/python-doc/python-newest/translate/#pt_BR/glossary_)
  - [library/index](https://app.transifex.com/python-doc/python-newest/translate/#pt_BR/library--index)
  - [library/intro](https://app.transifex.com/python-doc/python-newest/translate/#pt_BR/library--intro)
- - [library/constants](https://app.transifex.com/python-doc/python-newest/translate/#pt_BR/library--constants)
- - [library/stdtypes](https://app.transifex.com/python-doc/python-newest/translate/#pt_BR/library--stdtypes)
- - [library/exceptions](https://app.transifex.com/python-doc/python-newest/translate/#pt_BR/library--exceptions)
+ - [builtins/constants](https://app.transifex.com/python-doc/python-newest/translate/#pt_BR/builtins--constants)
+ - [builtins/stdtypes](https://app.transifex.com/python-doc/python-newest/translate/#pt_BR/builtins--stdtypes)
+ - [builtins/exceptions](https://app.transifex.com/python-doc/python-newest/translate/#pt_BR/builtins--exceptions)
  - [sphinx](https://app.transifex.com/python-doc/python-newest/translate/#pt_BR/sphinx)
 
 ## Prioridade 1
